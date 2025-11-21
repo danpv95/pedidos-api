@@ -1,14 +1,16 @@
 # ACME Pedidos API
 
-API REST desarrollada con Spring Boot (v3.4.12) y Java 17+. Gestiona la recepción de pedidos en formato JSON, los transforma a mensajería XML (SOAP) y se comunica con un sistema legado de abastecimiento.
+API REST desarrollada con Spring Boot para la gestión del ciclo de abastecimiento de pedidos. El servicio recibe solicitudes en formato JSON, las valida, las transforma a mensajería XML (SOAP) y se comunica con un sistema externo de gestión de pedidos.
 
-## 🚀 Características
+## 🚀 Características Principales
 
-* Exposición de API REST documentada con **Swagger/OpenAPI**.
-* Transformación de datos **JSON ↔ XML** usando JAXB.
-* **Mock Interno** incluido para simular el servicio SOAP externo (autocontenido).
-* Ejecución contenerizada con **Docker**.
-* Validación de datos de entrada.
+* **Arquitectura Limpia:** Separación de responsabilidades usando DTOs, Servicios e Interfaces.
+* **Transformación de Datos:** Conversión bidireccional JSON ↔ XML utilizando JAXB.
+* **Validación:** Reglas de negocio estrictas (JSR-380) con manejo global de excepciones.
+* **Integración SOAP:** Cliente HTTP robusto para comunicación con servicios Legacy.
+* **Mock Server Interno:** Incluye un controlador simulador para pruebas locales sin dependencias externas.
+* **Docker Ready:** Configuración completa con `Dockerfile` y `docker-compose`.
+* **Documentación API:** Swagger UI / OpenAPI 3.0.
 
 ## 📋 Requisitos Previos
 

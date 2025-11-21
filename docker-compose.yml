@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  acme-api:
+    container_name: acme-pedidos-api
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      - SPRING_PROFILES_ACTIVE=prod
+    restart: unless-stopped
